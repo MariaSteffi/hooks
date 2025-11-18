@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="14.756" tests="1" skipped="0" failures="1" errors="0">
+<testcase classname="Login functionality for demo site" name="Force failure for screenshot test" time="14.383">
+<failure type="java.lang.AssertionError" message="User is NOT redirected to dashboard! (Fail expected for screenshot test)">
+<![CDATA[java.lang.AssertionError: User is NOT redirected to dashboard! (Fail expected for screenshot test)
+	at stepdefinitions.Loginsteps.userShouldBeRedirectedToTheDashboard(Loginsteps.java:36)
+	at ✽.user should be redirected to the dashboard(file:///C:/Users/Admin/eclipse-workspace/bookcart/src/test/java/Feature/login.feature:16)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user is on the login page.............................................passed
+And clicks on the login button..............................................passed
+When user enters username "Admins" and password "admin1234".................passed
+Then user should be redirected to the dashboard.............................failed
+]]></system-out>
+</testcase>
+</testsuite>

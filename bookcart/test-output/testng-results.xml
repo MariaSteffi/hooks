@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-18T12:39:25 IST" name="Default suite" finished-at="2025-11-18T12:39:41 IST" duration-ms="15792">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.Test3@4988d8b8]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-11-18T12:39:25 IST" name="Default test" finished-at="2025-11-18T12:39:41 IST" duration-ms="15792">
+      <class name="runner.Test3">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.Test3@4988d8b8]" started-at="2025-11-18T12:39:25 IST" name="setUpClass" finished-at="2025-11-18T12:39:26 IST" duration-ms="1035" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@76cf841]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.Test3@4988d8b8]" started-at="2025-11-18T12:39:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-18T12:39:41 IST" duration-ms="14556" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Force failure for screenshot test"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login functionality for demo site"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[User is NOT redirected to dashboard! (Fail expected for screenshot test)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: User is NOT redirected to dashboard! (Fail expected for screenshot test)
+at stepdefinitions.Loginsteps.userShouldBeRedirectedToTheDashboard(Loginsteps.java:36)
+at ✽.user should be redirected to the dashboard(file:///C:/Users/Admin/eclipse-workspace/bookcart/src/test/java/Feature/login.feature:16)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.Test3@4988d8b8]" started-at="2025-11-18T12:39:41 IST" name="tearDownClass" finished-at="2025-11-18T12:39:41 IST" duration-ms="113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.Test3 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
